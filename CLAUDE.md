@@ -21,6 +21,9 @@ Do not turn a small personal app into a large platform.
 
 If two high-authority requirements materially conflict, stop and report the conflict.
 
+`docs/AGENT_HARNESS.md` is a subordinate execution guide. It supports this
+constitution and must not introduce a competing authority layer.
+
 ## Runtime / agent neutrality
 This repository is agent-runtime agnostic.
 
@@ -28,8 +31,13 @@ The current coding runtime is OmniRush under WSL, but do not assume Claude Code,
 
 `CLAUDE.md` is retained because the current OmniRush environment recognizes it as the repository-local instruction layer. It is a repository constitution, not a requirement to use Claude Code.
 
-## Mandatory execution loop
-**Understand → Inspect → Load only needed context/skills → Define acceptance criteria → Plan → Implement smallest safe change → Verify → Review diff → Runtime/device check when relevant → Report evidence → STOP**
+## Task-scoped execution loop
+For implementation tasks:
+**Understand → Inspect → Load only needed context/skills → Define acceptance criteria → Plan → Implement smallest safe change → Verify → Review diff → Runtime/device check when applicable → Report evidence → STOP**
+
+Read-only audits, research, reviews, planning, and documentation-only tasks use
+an appropriate inspect/research/review/plan/document loop instead. They must not
+be forced through implementation or device-verification steps.
 
 Never skip inspection merely because the task appears simple.
 
@@ -42,7 +50,7 @@ Use this order:
 3. Read only the relevant spec sections/files.
 4. Load only skills directly applicable to the task.
 5. Inspect only the code paths affected.
-6. Implement.
+6. Perform the requested work.
 7. Verify only the relevant risk surface, expanding verification when risk is high.
 
 Never load a skill just because it exists.
@@ -173,7 +181,7 @@ Stages:
 13 Final Integration
 14 Performance / Offline / Backup / Device QA
 
-Each page:
+For runnable mobile page implementation, each page follows:
 **Design → Implementation → Interaction → Animation → Data → Tests → Device verification → Visual review → PASS**
 
 Shared foundations are allowed only when genuinely shared. Do not build future pages early.
@@ -181,13 +189,17 @@ Shared foundations are allowed only when genuinely shared. Do not build future p
 ## Quality gates
 A task is complete only when its relevant acceptance criteria are verified.
 
+Security, privacy, and performance review are risk-dependent. Apply those
+checks when the change touches the relevant risk surface or the risk warrants
+it; do not require them for every trivial task.
+
 Verification may include:
 - TypeScript
 - tests
 - lint
 - Expo validation
 - Android build
-- real-device run
+- real-device run when runnable mobile behavior is produced or modified
 - navigation
 - safe area/keyboard
 - touch targets
@@ -214,7 +226,7 @@ Every completed task must report:
 - changed files
 - dependencies added/removed
 - checks/tests run and results
-- runtime/device verification
+- runtime/device verification when applicable
 - known limitations
 - security/privacy considerations when relevant
 - next step
@@ -226,7 +238,7 @@ A stage can advance only when:
 - acceptance criteria pass
 - no critical known regression remains
 - diff has been reviewed
-- required runtime/device verification is complete or explicitly documented as blocked
+- required runtime/device verification is complete or explicitly documented as blocked when the stage produces or modifies runnable mobile behavior
 - no scope creep was introduced
 
 Never silently advance stages.

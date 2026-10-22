@@ -3,6 +3,7 @@
 Skills are procedural tools, not mandatory checkboxes.
 
 Only skills with a physical `SKILL.md` in this repository are considered installed.
+The registry below is the complete installed set: 22 local skills.
 
 ## Primary UI authority
 `emil-design-eng`
