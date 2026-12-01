@@ -2,14 +2,38 @@
   "expo": {
     "name": "TQ Shreds",
     "slug": "tq-shreds",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "orientation": "portrait",
     "platforms": ["android"],
     "scheme": "tqshreds",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/brand/icon.png",
     "android": {
-      "package": "com.tqshreds.app"
+      "package": "com.tqshreds.app",
+      "versionCode": 2,
+      "allowBackup": false,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/brand/adaptive-icon.png",
+        "backgroundColor": "#F8EEDB"
+      }
     },
-    "plugins": ["expo-router", "expo-sqlite"],
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/brand/splash-logo.png",
+          "imageWidth": 260,
+          "resizeMode": "contain",
+          "backgroundColor": "#F8EEDB",
+          "dark": {
+            "image": "./assets/brand/splash-logo-dark.png",
+            "backgroundColor": "#121110"
+          }
+        }
+      ]
+    ],
     "experiments": {
       "typedRoutes": true
     }

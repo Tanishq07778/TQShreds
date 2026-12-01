@@ -1,9 +1,11 @@
 node_modules/
+node_modules
 .expo/
 dist/
 web-build/
 expo-env.d.ts
 *.tsbuildinfo
+.test-dist/
 
 .env
 .env.*
@@ -15,3 +17,17 @@ expo-env.d.ts
 npm-debug.*
 yarn-debug.*
 yarn-error.*
+
+# Android release signing - never commit
+*.jks
+*.keystore
+android/keystore.properties
+
+signing/
+*.apk
+*.aab
+release/
+
+# Retired 0.1.0 brand artwork: kept locally for provenance only, never
+# distributed. It must not be committed to the public repository.
+archive/

@@ -1,0 +1,267 @@
+TQ SHREDS — THIRD-PARTY NOTICES
+===============================
+
+TQ Shreds application source code is licensed under the Apache License,
+Version 2.0. The complete, unmodified licence text is in the repository file
+LICENSE, and is reproduced inside the app on the Licences screen
+(Settings -> About -> Licences).
+
+This file lists the third-party components distributed with, linked into, or
+used to build TQ Shreds, together with the attribution their licences require.
+It is the canonical repo copy of the notices also shown in the app.
+
+Scope of the Apache-2.0 licence
+-------------------------------
+The Apache-2.0 licence covers the application source code in this repository.
+It does not grant any rights to the TQ Shreds name, wordmark, logo, launcher
+icon, splash artwork or other brand assets. See
+docs/BRAND_AND_TRADEMARK_POLICY.md.
+
+Project copyright
+-----------------
+TQ Shreds — Copyright 2026 the TQ Shreds project author
+(GitHub: https://github.com/Tanishq07778).
+
+No legal entity, company or registered trademark is claimed. If a formal
+copyright holder line is required for a distribution, use the line above or
+replace it with the individual's legal name.
+
+How this file is maintained
+---------------------------
+Entries mirror docs/LICENSING_AUDIT.md, which records the audited dependency
+graph (757 JavaScript packages and 149 Maven coordinates) and what actually
+ships in the release APK after R8. Re-run the audit when dependencies change.
+
+-------------------------------------------------------------------------------
+1. MIT LICENCE — components
+-------------------------------------------------------------------------------
+
+The following components are licensed under the MIT License:
+
+  React, React DOM                        19.3.0
+    Copyright (c) Meta Platforms, Inc. and affiliates
+
+  React Native                            0.88.0
+    Copyright (c) Meta Platforms, Inc. and affiliates
+
+  Hermes                                  260318099.0.4
+    Copyright (c) Meta Platforms, Inc. and affiliates
+
+  Fresco (Android image pipeline)         3.7.0
+    Copyright (c) Meta Platforms, Inc. and affiliates
+
+  Yoga annotations                        1.19.0
+    Copyright (c) Meta Platforms, Inc. and affiliates
+
+  Bolts Tasks                             1.4.0
+    Copyright (c) Facebook, Inc. and its affiliates
+
+  Infer annotation                        0.18.0
+    Copyright (c) Meta Platforms, Inc. and affiliates
+
+  JSI (JavaScript Interface)
+    Copyright (c) Meta Platforms, Inc. and affiliates
+
+  Expo, Expo Modules, Expo Router, Expo Constants, Expo File System,
+  Expo SQLite, Expo Document Picker, Expo Linking, Expo Navigation Bar,
+  Expo Splash Screen, Expo System UI
+    Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
+
+  React Native Reanimated                 4.7.1
+    Copyright (c) 2016 Software Mansion
+
+  React Native Worklets                   0.13.0
+    Copyright (c) 2024 Software Mansion
+
+  React Native Screens                    4.30.0
+    Copyright (c) 2018 Software Mansion
+
+  React Native Gesture Handler
+    Copyright (c) 2016 Software Mansion
+
+  React Native Safe Area Context           5.10.1
+    Copyright (c) 2017 th3rdwave
+
+  React Native Masked View                 0.3.2
+    Copyright (c) React Native Masked View contributors
+
+  Kolibri (io.github.expo.kolibri)         0.2.3
+    Copyright (c) Expo
+
+  Brotli decoder (org.brotli:dec)          0.1.2
+    Copyright (c) 2009, 2010, 2013-2016 by the Brotli Authors
+
+MIT License text
+----------------
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+2. APACHE LICENSE 2.0 — components
+-------------------------------------------------------------------------------
+
+The following components are licensed under the Apache License, Version 2.0:
+
+  AndroidX (64 artifacts across 35 groups), Material Components
+    Copyright (C) The Android Open Source Project
+
+  Kotlin standard library, kotlin-annotations-jvm    2.2.20 / 1.3.72
+    Copyright 2010-2022 JetBrains s.r.o. and Kotlin Programming Language
+    contributors
+
+  JetBrains annotations                              23.0.0
+    Copyright 2000-2023 JetBrains s.r.o.
+
+  OkHttp, Okio                                       4.12.0 / 3.16.0
+    Copyright 2019 Square, Inc.
+
+  zstd-kmp (Kotlin wrapper)                          0.4.0
+    Copyright 2024 Square, Inc.
+
+  fbjni                                              0.7.0
+    Copyright (c) Meta Platforms, Inc. and affiliates
+
+  SoLoader                                           0.12.1
+    Copyright (c) Meta Platforms, Inc. and affiliates
+
+  jspecify                                           1.0.0
+    Copyright 2024 The JSpecify Authors
+
+  error_prone_annotations                            2.15.0
+    Copyright 2015 The Error Prone Authors
+
+  libc++ (libc++_shared.so, Android NDK)
+    Copyright (c) The LLVM Project
+    Apache-2.0 WITH LLVM-exception (text in section 5 below)
+
+The full Apache-2.0 text is in the repository LICENSE file, and in the app on
+the Licences screen.
+
+-------------------------------------------------------------------------------
+3. BSD 3-CLAUSE — components
+-------------------------------------------------------------------------------
+
+  Zstandard core (statically linked inside libzstd-kmp.so)
+    Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its contributors
+   may be used to endorse or promote products derived from this software
+   without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+-------------------------------------------------------------------------------
+4. MOZILLA PUBLIC LICENSE 2.0 — Public Suffix List data
+-------------------------------------------------------------------------------
+
+The release APK contains the Public Suffix List data file used by OkHttp:
+
+  okhttp3/internal/publicsuffix/publicsuffixes.gz
+  okhttp3/internal/publicsuffix/NOTICE
+
+The notice shipped alongside that data reads, verbatim:
+
+  Note that publicsuffixes.gz is compiled from The Public Suffix List:
+  https://publicsuffix.org/list/public_suffix_list.dat
+
+  It is subject to the terms of the Mozilla Public License, v. 2.0:
+  https://mozilla.org/MPL/2.0/
+
+The Public Suffix List is data, not linked code. It is unmodified, and the
+MPL-2.0 text is available at https://mozilla.org/MPL/2.0/. This project does
+not modify the list; if it ever does, the modified data must stay under
+MPL-2.0 and the source must be made available.
+
+-------------------------------------------------------------------------------
+5. LLVM EXCEPTION (Apache-2.0 WITH LLVM-exception)
+-------------------------------------------------------------------------------
+
+Applies to libc++ (libc++_shared.so) from the Android NDK. The exception text
+reads, verbatim:
+
+  ---- LLVM Exceptions to the Apache 2.0 License ----
+
+  As an exception, if, as a result of your compiling your source code, portions
+  of this Software are embedded into an Object form of such source code, you
+  may redistribute such embedded portions in such Object form without complying
+  with the conditions of Sections 4(a), 4(b) and 4(d) of the License.
+
+  In addition, if you combine or link compiled forms of this Software with
+  software that is licensed under the GPLv2 ("Combined Software") and if a
+  court of competent jurisdiction determines that the patent provision (Section
+  3), the indemnity provision (Section 9) or other Section of the License
+  conflicts with the conditions of the GPLv2, you may retroactively and
+  prospectively choose to deem waived or otherwise exclude such Section(s) of
+  the License, but only in their entirety and only with respect to the Combined
+  Software.
+
+-------------------------------------------------------------------------------
+6. BUILD-ONLY COMPONENTS
+-------------------------------------------------------------------------------
+
+The following components are used to build or bundle TQ Shreds but are not
+distributed in the release APK. They are listed for transparency:
+
+  node-forge                    1.4.0          BSD-3-Clause OR GPL-2.0
+                                                (BSD-3-Clause elected)
+  lightningcss (+ 2 platform binaries)
+                                1.33.0         MPL-2.0
+  caniuse-lite                  1.0.30001819   CC-BY-4.0
+  glob, minimatch, minipass, lru-cache,
+  path-scurry, sax                             BlueOak-1.0.0
+  argparse                      2.0.1          Python-2.0
+  big-integer, stream-buffers                  Unlicense
+  jsc-safe-url                  0.2.4          0BSD
+  TypeScript                    6.0.3          Apache-2.0
+  ESLint, eslint-config-expo, @types/react     MIT
+
+No GPL-only, LGPL or AGPL component is linked into or distributed with the
+app. node-forge is the only GPL-adjacent package in the tree, is build-only,
+and is used under its BSD-3-Clause option. See docs/LICENSING_AUDIT.md for the
+full evidence trail.
+
+-------------------------------------------------------------------------------
+7. ANDROID / EXPO NOTICES INSIDE THE APK
+-------------------------------------------------------------------------------
+
+The release APK also carries:
+
+  META-INF/androidx/annotation/annotation/LICENSE.txt   (Apache-2.0)
+  okhttp3/internal/publicsuffix/NOTICE                   (PSL / MPL-2.0)
+
+These are retained unmodified.
