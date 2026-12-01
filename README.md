@@ -1,6 +1,7 @@
 # TQ Shreds
 
-<img src="assets/brand/tq-shreds-logo.png" alt="TQ Shreds" width="340">
+<img width="900" height="698" alt="image" src="https://github.com/user-attachments/assets/07a9e700-6e73-41ec-9e78-d7e34ecd3cc4" />
+
 
 **A personal, offline training and nutrition journal for Android.**
 
